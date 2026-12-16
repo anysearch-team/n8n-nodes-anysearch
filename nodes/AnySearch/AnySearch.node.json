@@ -1,0 +1,29 @@
+{
+	"node": "@anysearch/n8n-nodes-anysearch.anySearch",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Utility"],
+	"alias": [
+		"anysearch",
+		"web search",
+		"ai search",
+		"vertical search",
+		"batch search",
+		"content extraction",
+		"web scrape",
+		"deep research",
+		"rag"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://www.anysearch.com/docs/auth"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/anysearch-team/n8n-nodes-anysearch#readme"
+			}
+		]
+	}
+}
